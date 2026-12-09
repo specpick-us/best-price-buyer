@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "best-price-buyer",
+  "version": "1.0.0",
+  "description": "Know which specs matter before you buy, get a shortlist of models that meet them, then compare live listings from Google Shopping, Amazon and Walmart through SpecPick on your iPhone.",
+  "author": {
+    "name": "OSHER MEVIN, INC.",
+    "email": "support@specpick.us",
+    "url": "https://specpick.us"
+  },
+  "homepage": "https://specpick.us/claude",
+  "repository": "https://github.com/specpick-us/best-price-buyer",
+  "license": "MIT",
+  "keywords": ["shopping", "price comparison", "buying guide", "product research", "google shopping", "amazon", "walmart", "specpick"]
+}

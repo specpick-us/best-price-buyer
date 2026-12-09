@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "specpick": {
+      "type": "streamable-http",
+      "url": "https://specpick.us/v2/mcp"
+    }
+  }
+}

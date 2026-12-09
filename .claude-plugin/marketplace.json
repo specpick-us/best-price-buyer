@@ -1,0 +1,15 @@
+{
+  "name": "specpick",
+  "description": "SpecPick's plugins for Claude Code",
+  "owner": {
+    "name": "OSHER MEVIN, INC.",
+    "email": "support@specpick.us"
+  },
+  "plugins": [
+    {
+      "name": "best-price-buyer",
+      "source": "./",
+      "description": "Know which specs matter before you buy, get a shortlist of models that meet them, then compare live listings from Google Shopping, Amazon and Walmart through SpecPick on your iPhone."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "best-price-buyer",
+  "displayName": "Best Price Buyer",
+  "version": "1.0.0",
+  "description": "Know which specs matter before you buy, get a shortlist of models that meet them, then compare live listings from Google Shopping, Amazon and Walmart through SpecPick on your iPhone.",
+  "author": {
+    "name": "OSHER MEVIN, INC.",
+    "email": "support@specpick.us",
+    "url": "https://specpick.us"
+  },
+  "homepage": "https://specpick.us/claude?utm_source=plugin&utm_medium=claude-code&utm_campaign=best-price-buyer",
+  "repository": "https://github.com/specpick-us/best-price-buyer",
+  "license": "MIT",
+  "keywords": ["shopping", "price comparison", "buying guide", "product research", "google shopping", "amazon", "walmart", "specpick"],
+  "documentationUrl": "https://specpick.us/claude",
+  "privacyPolicyUrl": "https://specpick.us/privacy",
+  "termsOfServiceUrl": "https://specpick.us/terms"
+}

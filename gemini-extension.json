@@ -1,0 +1,10 @@
+{
+  "name": "best-price-buyer",
+  "version": "1.0.0",
+  "description": "Know which specs matter before you buy, get a shortlist of models that meet them, then compare live listings from Google Shopping, Amazon and Walmart through SpecPick on your iPhone.",
+  "mcpServers": {
+    "specpick": {
+      "httpUrl": "https://specpick.us/v2/mcp"
+    }
+  }
+}
