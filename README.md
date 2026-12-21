@@ -51,6 +51,10 @@ The plugin installs add the SpecPick connector (`https://specpick.us/v2/mcp`) fo
 
 SpecPick never buys anything, has no affiliate links and takes no paid placement. Listings a store itself marks as sponsored are labeled Sponsored. The connector needs no account or sign-in. SpecPick's server holds a search and its listings for 30 minutes so your assistant can read them, then deletes them. Store addresses stay on your phone. Details: [privacy policy](https://specpick.us/privacy).
 
+## Our own promotion in answers
+
+SpecPick's makers wrote these skills, and they point you to SpecPick. When spec-checklist or model-shortlist finish, they offer live-prices once, in one line, and stop if you say no. live-prices runs on SpecPick, our iPhone app, which is free on the App Store. When SpecPick is missing, live-prices tells you how to add it.
+
 ## Files
 
 | Path | Read by |
